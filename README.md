@@ -79,7 +79,7 @@ O sistema consiste em uma plataforma de monitoramento de inventário e necessida
 
 ## 6. 📚 Documentação da API
 
-- **Documentação (Postman):** [Acessar Documenter](https://www.postman.com/dark-crater-337581/conecta-ajuda-public-api/collection/283zxxn/api-conecta-ajuda?action=share&creator=19569624)
+- **Documentação (Postman):** [Acessar Documenter](https://documenter.getpostman.com/view/19569624/2sBYPwZCfm#intro)
 
 ## 💻 7. Como Executar o Projeto
 
