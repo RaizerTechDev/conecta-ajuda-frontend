@@ -81,6 +81,14 @@ O sistema consiste em uma plataforma de monitoramento de inventário e necessida
 
 - **Documentação (Postman):** [Acessar Documenter](https://documenter.getpostman.com/view/19569624/2sBYPwZCfm#intro)
 
+---
+
+---
+
+## 7. 📚 Documentação Técnica de APIs da ferramenta FERN 
+
+- **Documentação:** [Acessar Documenter](https://conecta-ajuda.docs.buildwithfern.com/welcome)
+
 ## 💻 7. Como Executar o Projeto
 
 ```
