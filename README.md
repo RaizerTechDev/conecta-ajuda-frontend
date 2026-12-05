@@ -77,9 +77,9 @@ O sistema consiste em uma plataforma de monitoramento de inventário e necessida
 
 ---
 
-## 6. 📚 Documentação da API
+## 6. 📚 Documentação da API POSTMAN 
 
-- **Documentação (Postman):** [Acessar Documenter](https://documenter.getpostman.com/view/19569624/2sBYPwZCfm#intro)
+- **Documentação:** [Acessar Documenter](https://documenter.getpostman.com/view/19569624/2sBYPwZCfm#intro)
 
 ---
 
